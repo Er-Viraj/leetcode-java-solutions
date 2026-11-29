@@ -17,10 +17,13 @@
  * from the lowest: keep squaring the base, and whenever the
  * current bit is 1, multiply the current base into the result.
  * That is only O(log n) multiplications.
- * A negative exponent is a reciprocal: x^-n = (1/x)^n. The
- * exponent is held in a long, because -Integer.MIN_VALUE does
- * not fit in an int (negating -2^31 overflows), which is the
- * hidden trap in this problem.
+ * For a negative exponent, compute x^|n| first and return
+ * 1 / result at the end. Inverting x up front (1/x) loses
+ * precision when |x| is near 1 and |n| is huge, so the
+ * reciprocal is taken once, on the final answer, instead.
+ * The exponent is held in a long, because -Integer.MIN_VALUE
+ * does not fit in an int (negating -2^31 overflows), which is
+ * the hidden trap in this problem.
  *
  * Time: O(log |n|) — one step per bit of the exponent
  * Space: O(1) — iterative, no recursion stack
@@ -29,19 +32,20 @@ class Solution {
     public double myPow(double x, int n) {
         // long, because -Integer.MIN_VALUE (2^31) overflows an int.
         long exp = n;
-        if (exp < 0) {
-            x = 1 / x;
+        boolean negative = exp < 0;
+        if (negative) {
             exp = -exp;
         }
 
         double result = 1.0;
+        double base = x;
         while (exp > 0) {
             if ((exp & 1) == 1) {
-                result *= x; // this bit is set: include current power
+                result *= base; // this bit is set: include current power
             }
-            x *= x; // square the base: exponent doubles
+            base *= base; // square the base: exponent doubles
             exp >>= 1;
         }
-        return result;
+        return negative ? 1 / result : result;
     }
 }
