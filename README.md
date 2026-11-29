@@ -169,7 +169,7 @@ visible without opening the file.
 | --- | --- | --- | --- | --- |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Peel digits, overflow check before each push | [0007-reverse-integer-medium.java](math/0007-reverse-integer-medium.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse only the second half, compare halves | [0009-palindrome-number-easy.java](math/0009-palindrome-number-easy.java) |
-| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Binary exponentiation, long for -MIN_VALUE | [0050-powx-n-medium.java](math/0050-powx-n-medium.java) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Binary exponentiation on |n|, invert the result | [0050-powx-n-medium.java](math/0050-powx-n-medium.java) |
 
 ## Note
 
