@@ -34,6 +34,7 @@ visible without opening the file.
 | 15 | 27 Nov 2026 | Strings | 3 |
  | 16 | 28 Nov 2026 | Trie | 3 |
  | 17 | 29 Nov 2026 | Math | 3 |
+ | 18 | 30 Nov 2026 | Sorting | 4 |
 
 ## Arrays & Hashing
 
@@ -170,6 +171,15 @@ visible without opening the file.
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Peel digits, overflow check before each push | [0007-reverse-integer-medium.java](math/0007-reverse-integer-medium.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse only the second half, compare halves | [0009-palindrome-number-easy.java](math/0009-palindrome-number-easy.java) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Binary exponentiation on abs(n), invert the result | [0050-powx-n-medium.java](math/0050-powx-n-medium.java) |
+
+## Sorting
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Min-heap of the k list heads, pop smallest, push its next | [0023-merge-k-sorted-lists-hard.java](sorting/0023-merge-k-sorted-lists-hard.java) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Dutch National Flag, three pointers, one pass | [0075-sort-colors-medium.java](sorting/0075-sort-colors-medium.java) |
+| 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Merge from the back into the empty tail, O(1) space | [0088-merge-sorted-array-easy.java](sorting/0088-merge-sorted-array-easy.java) |
+| 148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | Top-down merge sort, split with slow/fast pointers | [0148-sort-list-medium.java](sorting/0148-sort-list-medium.java) |
 
 ## Note
 
