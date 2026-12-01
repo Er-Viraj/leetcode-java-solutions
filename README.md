@@ -1,6 +1,6 @@
 # LeetCode Solutions in Java
 
-Daily LeetCode practice in Java — 2–3 problems a day, topic by topic.
+Daily LeetCode practice in Java — 4 problems a day, topic by topic.
 I solve on LeetCode myself under `engineer_viraj`; this repo is my organised
 reference copy, with the approach and complexity written on each file so I can
 revise fast before interviews.
@@ -35,6 +35,7 @@ visible without opening the file.
  | 16 | 28 Nov 2026 | Trie | 3 |
  | 17 | 29 Nov 2026 | Math | 3 |
  | 18 | 30 Nov 2026 | Sorting | 4 |
+| 19 | 1 Dec 2026 | Prefix Sum | 4 |
 
 ## Arrays & Hashing
 
@@ -180,6 +181,15 @@ visible without opening the file.
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Dutch National Flag, three pointers, one pass | [0075-sort-colors-medium.java](sorting/0075-sort-colors-medium.java) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Merge from the back into the empty tail, O(1) space | [0088-merge-sorted-array-easy.java](sorting/0088-merge-sorted-array-easy.java) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | Top-down merge sort, split with slow/fast pointers | [0148-sort-list-medium.java](sorting/0148-sort-list-medium.java) |
+
+## Prefix Sum
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two pointers, water level is the shorter of the two running maxima | [0042-trapping-rain-water-hard.java](prefix-sum/0042-trapping-rain-water-hard.java) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix and suffix products in two passes, no division | [0238-product-of-array-except-self-medium.java](prefix-sum/0238-product-of-array-except-self-medium.java) |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix sum + HashMap of earlier prefix counts | [0560-subarray-sum-equals-k-medium.java](prefix-sum/0560-subarray-sum-equals-k-medium.java) |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Running sum in place, each entry builds on the previous | [1480-running-sum-of-1d-array-easy.java](prefix-sum/1480-running-sum-of-1d-array-easy.java) |
 
 ## Note
 
