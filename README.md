@@ -36,6 +36,7 @@ visible without opening the file.
  | 17 | 29 Nov 2026 | Math | 3 |
  | 18 | 30 Nov 2026 | Sorting | 4 |
 | 19 | 1 Dec 2026 | Prefix Sum | 4 |
+| 20 | 2 Dec 2026 | Design | 4 |
 
 ## Arrays & Hashing
 
@@ -190,6 +191,15 @@ visible without opening the file.
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix and suffix products in two passes, no division | [0238-product-of-array-except-self-medium.java](prefix-sum/0238-product-of-array-except-self-medium.java) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix sum + HashMap of earlier prefix counts | [0560-subarray-sum-equals-k-medium.java](prefix-sum/0560-subarray-sum-equals-k-medium.java) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Running sum in place, each entry builds on the previous | [1480-running-sum-of-1d-array-easy.java](prefix-sum/1480-running-sum-of-1d-array-easy.java) |
+
+## Design
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | HashMap + doubly linked list with sentinel nodes, most recent at the front | [0146-lru-cache-medium.java](design/0146-lru-cache-medium.java) |
+| 355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | Global timestamp + per-user tweet lists, min-heap of the 10 newest | [0355-design-twitter-medium.java](design/0355-design-twitter-medium.java) |
+| 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | Frequency buckets in recency order + minFreq pointer | [0460-lfu-cache-hard.java](design/0460-lfu-cache-hard.java) |
+| 705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Direct addressing, boolean array indexed by the key | [0705-design-hashset-easy.java](design/0705-design-hashset-easy.java) |
 
 ## Note
 
