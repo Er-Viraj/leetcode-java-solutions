@@ -37,6 +37,8 @@ visible without opening the file.
  | 18 | 30 Nov 2026 | Sorting | 4 |
 | 19 | 1 Dec 2026 | Prefix Sum | 4 |
 | 20 | 2 Dec 2026 | Design | 4 |
+| 21 | 3 Dec 2026 | Union Find | 4 |
+
 
 ## Arrays & Hashing
 
@@ -200,6 +202,17 @@ visible without opening the file.
 | 355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | Global timestamp + per-user tweet lists, min-heap of the 10 newest | [0355-design-twitter-medium.java](design/0355-design-twitter-medium.java) |
 | 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | Frequency buckets in recency order + minFreq pointer | [0460-lfu-cache-hard.java](design/0460-lfu-cache-hard.java) |
 | 705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | Direct addressing, boolean array indexed by the key | [0705-design-hashset-easy.java](design/0705-design-hashset-easy.java) |
+
+## Union Find
+
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Union-Find, union connected cities, count distinct roots | [0547-number-of-provinces-medium.java](union-find/0547-number-of-provinces-medium.java) |
+| 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Union edges in order, first edge inside one component is redundant | [0684-redundant-connection-medium.java](union-find/0684-redundant-connection-medium.java) |
+| 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | Hard | Union couples sharing a seat pair, answer is n minus components | [0765-couples-holding-hands-hard.java](union-find/0765-couples-holding-hands-hard.java) |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-Find, source and destination share a root | [1971-find-if-path-exists-in-graph-easy.java](union-find/1971-find-if-path-exists-in-graph-easy.java) |
+
 
 ## Note
 
