@@ -38,7 +38,6 @@ visible without opening the file.
 | 19 | 1 Dec 2026 | Prefix Sum | 4 |
 | 20 | 2 Dec 2026 | Design | 4 |
 | 21 | 3 Dec 2026 | Union Find | 4 |
-
 | 22 | 4 Dec 2026 | Monotonic Stack | 4 |
 
 ## Arrays & Hashing
