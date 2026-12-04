@@ -39,6 +39,7 @@ visible without opening the file.
 | 20 | 2 Dec 2026 | Design | 4 |
 | 21 | 3 Dec 2026 | Union Find | 4 |
 
+| 22 | 4 Dec 2026 | Monotonic Stack | 4 |
 
 ## Arrays & Hashing
 
@@ -212,6 +213,15 @@ visible without opening the file.
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Union edges in order, first edge inside one component is redundant | [0684-redundant-connection-medium.java](union-find/0684-redundant-connection-medium.java) |
 | 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | Hard | Union couples sharing a seat pair, answer is n minus components | [0765-couples-holding-hands-hard.java](union-find/0765-couples-holding-hands-hard.java) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-Find, source and destination share a root | [1971-find-if-path-exists-in-graph-easy.java](union-find/1971-find-if-path-exists-in-graph-easy.java) |
+## Monotonic Stack
+
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | Increasing stack, popped bar's walls are the current bar and the new stack top | [0084-largest-rectangle-in-histogram-hard.java](monotonic-stack/0084-largest-rectangle-in-histogram-hard.java) |
+| 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Decreasing stack maps each value to its next greater, then answer queries | [0496-next-greater-element-i-easy.java](monotonic-stack/0496-next-greater-element-i-easy.java) |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Decreasing stack of indices, wait is the index difference | [0739-daily-temperatures-medium.java](monotonic-stack/0739-daily-temperatures-medium.java) |
+| 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Decreasing stack of (price, span) pairs, accumulate spans when popping | [0901-online-stock-span-medium.java](monotonic-stack/0901-online-stock-span-medium.java) |
 
 
 ## Note
