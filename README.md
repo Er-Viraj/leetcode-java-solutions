@@ -32,13 +32,14 @@ visible without opening the file.
 | 13 | 25 Nov 2026 | Bit Manipulation | 3 |
 | 14 | 26 Nov 2026 | Intervals | 3 |
 | 15 | 27 Nov 2026 | Strings | 3 |
- | 16 | 28 Nov 2026 | Trie | 3 |
- | 17 | 29 Nov 2026 | Math | 3 |
- | 18 | 30 Nov 2026 | Sorting | 4 |
+| 16 | 28 Nov 2026 | Trie | 3 |
+| 17 | 29 Nov 2026 | Math | 3 |
+| 18 | 30 Nov 2026 | Sorting | 4 |
 | 19 | 1 Dec 2026 | Prefix Sum | 4 |
 | 20 | 2 Dec 2026 | Design | 4 |
 | 21 | 3 Dec 2026 | Union Find | 4 |
 | 22 | 4 Dec 2026 | Monotonic Stack | 4 |
+| 23 | 5 Dec 2026 | Matrix | 4 |
 
 ## Arrays & Hashing
 
@@ -222,6 +223,14 @@ visible without opening the file.
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Decreasing stack of indices, wait is the index difference | [0739-daily-temperatures-medium.java](monotonic-stack/0739-daily-temperatures-medium.java) |
 | 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | Decreasing stack of (price, span) pairs, accumulate spans when popping | [0901-online-stock-span-medium.java](monotonic-stack/0901-online-stock-span-medium.java) |
 
+## Matrix
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Transpose, then reverse each row | [0048-rotate-image-medium.java](matrix/0048-rotate-image-medium.java) |
+| 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Four shrinking walls, guard the last row and column | [0054-spiral-matrix-medium.java](matrix/0054-spiral-matrix-medium.java) |
+| 85 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | Per-row histogram heights, monotonic-stack rectangle per row | [0085-maximal-rectangle-hard.java](matrix/0085-maximal-rectangle-hard.java) |
+| 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Fresh n x m result, result[c][r] = matrix[r][c] | [0867-transpose-matrix-easy.java](matrix/0867-transpose-matrix-easy.java) |
 
 ## Note
 
