@@ -40,6 +40,7 @@ visible without opening the file.
 | 21 | 3 Dec 2026 | Union Find | 4 |
 | 22 | 4 Dec 2026 | Monotonic Stack | 4 |
 | 23 | 5 Dec 2026 | Matrix | 4 |
+| 24 | 6 Dec 2026 | Binary Search Tree | 4 |
 
 ## Arrays & Hashing
 
@@ -231,6 +232,14 @@ visible without opening the file.
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Four shrinking walls, guard the last row and column | [0054-spiral-matrix-medium.java](matrix/0054-spiral-matrix-medium.java) |
 | 85 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard | Per-row histogram heights, monotonic-stack rectangle per row | [0085-maximal-rectangle-hard.java](matrix/0085-maximal-rectangle-hard.java) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Fresh n x m result, result[c][r] = matrix[r][c] | [0867-transpose-matrix-easy.java](matrix/0867-transpose-matrix-easy.java) |
+
+## Binary Search Tree
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 99 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Hard | In-order walk, spot the order drops, swap the two misplaced values | [0099-recover-binary-search-tree-hard.java](bst/0099-recover-binary-search-tree-hard.java) |
+| 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Iterative in-order with a stack, stop at the kth node visited | [0230-kth-smallest-element-in-a-bst-medium.java](bst/0230-kth-smallest-element-in-a-bst-medium.java) |
+| 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Find the node, replace with inorder successor for the two-child case | [0450-delete-node-in-a-bst-medium.java](bst/0450-delete-node-in-a-bst-medium.java) |
+| 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Easy | Walk down using the BST property, left if smaller, right if larger | [0700-search-in-a-binary-search-tree-easy.java](bst/0700-search-in-a-binary-search-tree-easy.java) |
 
 ## Note
 
