@@ -41,6 +41,7 @@ visible without opening the file.
 | 22 | 4 Dec 2026 | Monotonic Stack | 4 |
 | 23 | 5 Dec 2026 | Matrix | 4 |
 | 24 | 6 Dec 2026 | Binary Search Tree | 4 |
+| 25 | 7 Dec 2026 | Recursion | 4 |
 
 ## Arrays & Hashing
 
@@ -175,7 +176,7 @@ visible without opening the file.
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Peel digits, overflow check before each push | [0007-reverse-integer-medium.java](math/0007-reverse-integer-medium.java) |
-| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse only the second half, compare halves | [0009-palindrome-number-easy.java](math/0009-palindrome-number-easy.java) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse only the second half, compare halves | [0009-palindrome-number-medium.java](math/0009-palindrome-number-medium.java) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Binary exponentiation on abs(n), invert the result | [0050-powx-n-medium.java](math/0050-powx-n-medium.java) |
 
 ## Sorting
@@ -214,6 +215,7 @@ visible without opening the file.
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Union edges in order, first edge inside one component is redundant | [0684-redundant-connection-medium.java](union-find/0684-redundant-connection-medium.java) |
 | 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | Hard | Union couples sharing a seat pair, answer is n minus components | [0765-couples-holding-hands-hard.java](union-find/0765-couples-holding-hands-hard.java) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-Find, source and destination share a root | [1971-find-if-path-exists-in-graph-easy.java](union-find/1971-find-if-path-exists-in-graph-easy.java) |
+
 ## Monotonic Stack
 
 
@@ -240,6 +242,15 @@ visible without opening the file.
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Medium | Iterative in-order with a stack, stop at the kth node visited | [0230-kth-smallest-element-in-a-bst-medium.java](bst/0230-kth-smallest-element-in-a-bst-medium.java) |
 | 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | Medium | Find the node, replace with inorder successor for the two-child case | [0450-delete-node-in-a-bst-medium.java](bst/0450-delete-node-in-a-bst-medium.java) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Easy | Walk down using the BST property, left if smaller, right if larger | [0700-search-in-a-binary-search-tree-easy.java](bst/0700-search-in-a-binary-search-tree-easy.java) |
+
+## Recursion
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Memoized recursion, '*' matches zero or more of the preceding element | [0010-regular-expression-matching-hard.java](recursion/0010-regular-expression-matching-hard.java) |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking, add '(' while open < n and ')' while close < open | [0022-generate-parentheses-medium.java](recursion/0022-generate-parentheses-medium.java) |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Backtracking, reuse candidates from the start index | [0039-combination-sum-medium.java](recursion/0039-combination-sum-medium.java) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Memoized recursion, fib(n) = fib(n - 1) + fib(n - 2) | [0509-fibonacci-number-easy.java](recursion/0509-fibonacci-number-easy.java) |
 
 ## Note
 
