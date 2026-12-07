@@ -176,7 +176,7 @@ visible without opening the file.
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Peel digits, overflow check before each push | [0007-reverse-integer-medium.java](math/0007-reverse-integer-medium.java) |
-| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse only the second half, compare halves | [0009-palindrome-number-medium.java](math/0009-palindrome-number-medium.java) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse only the second half, compare halves | [0009-palindrome-number-easy.java](math/0009-palindrome-number-easy.java) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Binary exponentiation on abs(n), invert the result | [0050-powx-n-medium.java](math/0050-powx-n-medium.java) |
 
 ## Sorting
@@ -215,7 +215,6 @@ visible without opening the file.
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Union edges in order, first edge inside one component is redundant | [0684-redundant-connection-medium.java](union-find/0684-redundant-connection-medium.java) |
 | 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | Hard | Union couples sharing a seat pair, answer is n minus components | [0765-couples-holding-hands-hard.java](union-find/0765-couples-holding-hands-hard.java) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-Find, source and destination share a root | [1971-find-if-path-exists-in-graph-easy.java](union-find/1971-find-if-path-exists-in-graph-easy.java) |
-
 ## Monotonic Stack
 
 
