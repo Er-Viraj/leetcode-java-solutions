@@ -42,6 +42,7 @@ visible without opening the file.
 | 23 | 5 Dec 2026 | Matrix | 4 |
 | 24 | 6 Dec 2026 | Binary Search Tree | 4 |
 | 25 | 7 Dec 2026 | Recursion | 4 |
+| 26 | 8 Dec 2026 | Breadth-First Search | 4 |
 
 ## Arrays & Hashing
 
@@ -251,7 +252,18 @@ visible without opening the file.
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Backtracking, reuse candidates from the start index | [0039-combination-sum-medium.java](recursion/0039-combination-sum-medium.java) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Memoized recursion, fib(n) = fib(n - 1) + fib(n - 2) | [0509-fibonacci-number-easy.java](recursion/0509-fibonacci-number-easy.java) |
 
+## Breadth-First Search
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Easy | BFS level by level, first leaf reached is the nearest | [0111-minimum-depth-of-binary-tree-easy.java](bfs/0111-minimum-depth-of-binary-tree-easy.java) |
+| 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | BFS over words, neighbours by one-letter changes, unvisited set | [0127-word-ladder-hard.java](bfs/0127-word-ladder-hard.java) |
+| 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | BFS uphill from both ocean borders, answer is the intersection | [0417-pacific-atlantic-water-flow-medium.java](bfs/0417-pacific-atlantic-water-flow-medium.java) |
+| 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | Multi-source BFS from all zeros, first wave gives the shortest distance | [0542-01-matrix-medium.java](bfs/0542-01-matrix-medium.java) |
+
+
 ## Note
+
 
 Reference solutions for learning and revision. These solutions are also
 submitted on LeetCode under `engineer_viraj`.
