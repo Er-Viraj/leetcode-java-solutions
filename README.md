@@ -43,6 +43,7 @@ visible without opening the file.
 | 24 | 6 Dec 2026 | Binary Search Tree | 4 |
 | 25 | 7 Dec 2026 | Recursion | 4 |
 | 26 | 8 Dec 2026 | Breadth-First Search | 4 |
+|27|9 Dec 2026|Depth-First Search|4|
 
 ## Arrays & Hashing
 
@@ -261,6 +262,15 @@ visible without opening the file.
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | BFS uphill from both ocean borders, answer is the intersection | [0417-pacific-atlantic-water-flow-medium.java](bfs/0417-pacific-atlantic-water-flow-medium.java) |
 | 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | Multi-source BFS from all zeros, first wave gives the shortest distance | [0542-01-matrix-medium.java](bfs/0542-01-matrix-medium.java) |
 
+
+## Depth-First Search
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Recursive DFS, 1 plus the deeper subtree's depth | [0104-maximum-depth-of-binary-tree-easy.java](dfs/0104-maximum-depth-of-binary-tree-easy.java) |
+| 113 | [Path Sum II](https://leetcode.com/problems/path-sum-ii/) | Medium | DFS with backtracking, record root-to-leaf paths matching the target sum | [0113-path-sum-ii-medium.java](dfs/0113-path-sum-ii-medium.java) |
+| 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie of words + grid DFS, prune paths that are not word prefixes | [0212-word-search-ii-hard.java](dfs/0212-word-search-ii-hard.java) |
+| 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | DFS with backtracking on a DAG, no visited set needed | [0797-all-paths-from-source-to-target-medium.java](dfs/0797-all-paths-from-source-to-target-medium.java) |
 
 ## Note
 
