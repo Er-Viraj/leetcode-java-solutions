@@ -43,7 +43,8 @@ visible without opening the file.
 | 24 | 6 Dec 2026 | Binary Search Tree | 4 |
 | 25 | 7 Dec 2026 | Recursion | 4 |
 | 26 | 8 Dec 2026 | Breadth-First Search | 4 |
-|27|9 Dec 2026|Depth-First Search|4|
+| 27 | 9 Dec 2026 | Depth-First Search | 4 |
+| 28 | 10 Dec 2026 | Topological Sort | 4 |
 
 ## Arrays & Hashing
 
@@ -169,9 +170,9 @@ visible without opening the file.
 
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
-| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Shrink prefix until it fits each string | [0014-longest-common-prefix-easy.java](trie/0014-longest-common-prefix-easy.java) |
-| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Trie nodes, 26 children each | [0208-implement-trie-prefix-tree-medium.java](trie/0208-implement-trie-prefix-tree-medium.java) |
-| 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Trie + recursive '.' search | [0211-design-add-and-search-words-data-structure-medium.java](trie/0211-design-add-and-search-words-data-structure-medium.java) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Horizontal scan, shrink the first string until it prefixes all | [0014-longest-common-prefix-easy.java](trie/0014-longest-common-prefix-easy.java) |
+| 208 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | Trie node with 26 child slots + end-of-word flag | [0208-implement-trie-prefix-tree-medium.java](trie/0208-implement-trie-prefix-tree-medium.java) |
+| 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Trie + DFS, '.' branches into every child | [0211-design-add-and-search-words-data-structure-medium.java](trie/0211-design-add-and-search-words-data-structure-medium.java) |
 
 ## Math
 
@@ -210,15 +211,14 @@ visible without opening the file.
 
 ## Union Find
 
-
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
 | 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | Union-Find, union connected cities, count distinct roots | [0547-number-of-provinces-medium.java](union-find/0547-number-of-provinces-medium.java) |
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | Union edges in order, first edge inside one component is redundant | [0684-redundant-connection-medium.java](union-find/0684-redundant-connection-medium.java) |
 | 765 | [Couples Holding Hands](https://leetcode.com/problems/couples-holding-hands/) | Hard | Union couples sharing a seat pair, answer is n minus components | [0765-couples-holding-hands-hard.java](union-find/0765-couples-holding-hands-hard.java) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-Find, source and destination share a root | [1971-find-if-path-exists-in-graph-easy.java](union-find/1971-find-if-path-exists-in-graph-easy.java) |
-## Monotonic Stack
 
+## Monotonic Stack
 
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
@@ -237,6 +237,7 @@ visible without opening the file.
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Fresh n x m result, result[c][r] = matrix[r][c] | [0867-transpose-matrix-easy.java](matrix/0867-transpose-matrix-easy.java) |
 
 ## Binary Search Tree
+
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
 | 99 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Hard | In-order walk, spot the order drops, swap the two misplaced values | [0099-recover-binary-search-tree-hard.java](bst/0099-recover-binary-search-tree-hard.java) |
@@ -248,10 +249,10 @@ visible without opening the file.
 
 | # | Problem | Difficulty | Approach | Solution |
 | --- | --- | --- | --- | --- |
-| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Memoized recursion, '*' matches zero or more of the preceding element | [0010-regular-expression-matching-hard.java](recursion/0010-regular-expression-matching-hard.java) |
-| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking, add '(' while open < n and ')' while close < open | [0022-generate-parentheses-medium.java](recursion/0022-generate-parentheses-medium.java) |
-| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Backtracking, reuse candidates from the start index | [0039-combination-sum-medium.java](recursion/0039-combination-sum-medium.java) |
-| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Memoized recursion, fib(n) = fib(n - 1) + fib(n - 2) | [0509-fibonacci-number-easy.java](recursion/0509-fibonacci-number-easy.java) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Recursion with memoisation on the two positions, star matches zero or one more | [0010-regular-expression-matching-hard.java](recursion/0010-regular-expression-matching-hard.java) |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking, add '(' while open remains, ')' only while it stays behind open | [0022-generate-parentheses-medium.java](recursion/0022-generate-parentheses-medium.java) |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Backtracking with a start index so each combination is built once, reuse allowed | [0039-combination-sum-medium.java](recursion/0039-combination-sum-medium.java) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Memoised recursion, each fib(i) computed once | [0509-fibonacci-number-easy.java](recursion/0509-fibonacci-number-easy.java) |
 
 ## Breadth-First Search
 
@@ -262,7 +263,6 @@ visible without opening the file.
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | BFS uphill from both ocean borders, answer is the intersection | [0417-pacific-atlantic-water-flow-medium.java](bfs/0417-pacific-atlantic-water-flow-medium.java) |
 | 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | Multi-source BFS from all zeros, first wave gives the shortest distance | [0542-01-matrix-medium.java](bfs/0542-01-matrix-medium.java) |
 
-
 ## Depth-First Search
 
 | # | Problem | Difficulty | Approach | Solution |
@@ -272,8 +272,16 @@ visible without opening the file.
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie of words + grid DFS, prune paths that are not word prefixes | [0212-word-search-ii-hard.java](dfs/0212-word-search-ii-hard.java) |
 | 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | DFS with backtracking on a DAG, no visited set needed | [0797-all-paths-from-source-to-target-medium.java](dfs/0797-all-paths-from-source-to-target-medium.java) |
 
-## Note
+## Topological Sort
 
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Kahn's algorithm, peel zero in-degree courses, all taken means no cycle | [0207-course-schedule-medium.java](topological-sort/0207-course-schedule-medium.java) |
+| 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Kahn's algorithm, the pop order is a valid topological order | [0210-course-schedule-ii-medium.java](topological-sort/0210-course-schedule-ii-medium.java) |
+| 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | DFS with memoisation on the implicit DAG, no visited set needed | [0329-longest-increasing-path-in-a-matrix-hard.java](topological-sort/0329-longest-increasing-path-in-a-matrix-hard.java) |
+| 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Easy | Net trust score per person, the judge is the only one at n - 1 | [0997-find-the-town-judge-easy.java](topological-sort/0997-find-the-town-judge-easy.java) |
+
+## Note
 
 Reference solutions for learning and revision. These solutions are also
 submitted on LeetCode under `engineer_viraj`.
