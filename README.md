@@ -45,6 +45,7 @@ visible without opening the file.
 | 26 | 8 Dec 2026 | Breadth-First Search | 4 |
 | 27 | 9 Dec 2026 | Depth-First Search | 4 |
 | 28 | 10 Dec 2026 | Topological Sort | 4 |
+| 29 | 11 Dec 2026 | Two Heaps | 4 |
 
 ## Arrays & Hashing
 
@@ -280,6 +281,15 @@ visible without opening the file.
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Kahn's algorithm, the pop order is a valid topological order | [0210-course-schedule-ii-medium.java](topological-sort/0210-course-schedule-ii-medium.java) |
 | 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | DFS with memoisation on the implicit DAG, no visited set needed | [0329-longest-increasing-path-in-a-matrix-hard.java](topological-sort/0329-longest-increasing-path-in-a-matrix-hard.java) |
 | 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Easy | Net trust score per person, the judge is the only one at n - 1 | [0997-find-the-town-judge-easy.java](topological-sort/0997-find-the-town-judge-easy.java) |
+
+## Two Heaps
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | Two heaps split the stream at the median, lower half max-heap, upper half min-heap | [0295-find-median-from-data-stream-hard.java](two-heaps/0295-find-median-from-data-stream-hard.java) |
+| 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Medium | Min-heap of row heads, pop the smallest pair, push the next pair from its row | [0373-find-k-pairs-with-smallest-sums-medium.java](two-heaps/0373-find-k-pairs-with-smallest-sums-medium.java) |
+| 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | Frequency map + min-heap of size k, weakest candidate on top, reverse at the end | [0692-top-k-frequent-words-medium.java](two-heaps/0692-top-k-frequent-words-medium.java) |
+| 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | Min-heap of the k largest seen so far, root is the kth largest | [0703-kth-largest-element-in-a-stream-easy.java](two-heaps/0703-kth-largest-element-in-a-stream-easy.java) |
 
 ## Note
 
