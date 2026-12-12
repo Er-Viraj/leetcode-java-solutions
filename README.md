@@ -46,6 +46,7 @@ visible without opening the file.
 | 27 | 9 Dec 2026 | Depth-First Search | 4 |
 | 28 | 10 Dec 2026 | Topological Sort | 4 |
 | 29 | 11 Dec 2026 | Two Heaps | 4 |
+| 30 | 12 Dec 2026 | Divide and Conquer | 4 |
 
 ## Arrays & Hashing
 
@@ -290,6 +291,15 @@ visible without opening the file.
 | 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Medium | Min-heap of row heads, pop the smallest pair, push the next pair from its row | [0373-find-k-pairs-with-smallest-sums-medium.java](two-heaps/0373-find-k-pairs-with-smallest-sums-medium.java) |
 | 692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | Frequency map + min-heap of size k, weakest candidate on top, reverse at the end | [0692-top-k-frequent-words-medium.java](two-heaps/0692-top-k-frequent-words-medium.java) |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | Min-heap of the k largest seen so far, root is the kth largest | [0703-kth-largest-element-in-a-stream-easy.java](two-heaps/0703-kth-largest-element-in-a-stream-easy.java) |
+
+## Divide and Conquer
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Parallel bit counting, sum adjacent bit fields with masks | [0191-number-of-1-bits-easy.java](divide-and-conquer/0191-number-of-1-bits-easy.java) |
+| 241 | [Different Ways to Add Parentheses](https://leetcode.com/problems/different-ways-to-add-parentheses/) | Medium | Split at each operator, combine every left result with every right result, memoised | [0241-different-ways-to-add-parentheses-medium.java](divide-and-conquer/0241-different-ways-to-add-parentheses-medium.java) |
+| 315 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | Merge sort on indices, right-half elements placed first are the smaller ones after | [0315-count-of-smaller-numbers-after-self-hard.java](divide-and-conquer/0315-count-of-smaller-numbers-after-self-hard.java) |
+| 395 | [Longest Substring with At Least K Repeating Characters](https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/) | Medium | Split the range at any letter appearing fewer than k times, solve both sides | [0395-longest-substring-with-at-least-k-repeating-characters-medium.java](divide-and-conquer/0395-longest-substring-with-at-least-k-repeating-characters-medium.java) |
 
 ## Note
 
