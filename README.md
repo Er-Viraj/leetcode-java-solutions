@@ -47,6 +47,7 @@ visible without opening the file.
 | 28 | 10 Dec 2026 | Topological Sort | 4 |
 | 29 | 11 Dec 2026 | Two Heaps | 4 |
 | 30 | 12 Dec 2026 | Divide and Conquer | 4 |
+| 31 | 13 Dec 2026 | Segment Tree / Fenwick Tree | 4 |
 
 ## Arrays & Hashing
 
@@ -300,6 +301,15 @@ visible without opening the file.
 | 241 | [Different Ways to Add Parentheses](https://leetcode.com/problems/different-ways-to-add-parentheses/) | Medium | Split at each operator, combine every left result with every right result, memoised | [0241-different-ways-to-add-parentheses-medium.java](divide-and-conquer/0241-different-ways-to-add-parentheses-medium.java) |
 | 315 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | Merge sort on indices, right-half elements placed first are the smaller ones after | [0315-count-of-smaller-numbers-after-self-hard.java](divide-and-conquer/0315-count-of-smaller-numbers-after-self-hard.java) |
 | 395 | [Longest Substring with At Least K Repeating Characters](https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/) | Medium | Split the range at any letter appearing fewer than k times, solve both sides | [0395-longest-substring-with-at-least-k-repeating-characters-medium.java](divide-and-conquer/0395-longest-substring-with-at-least-k-repeating-characters-medium.java) |
+
+## Segment Tree / Fenwick Tree
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | Prefix sums, range sum is one subtraction | [0303-range-sum-query-immutable-easy.java](segment-tree/0303-range-sum-query-immutable-easy.java) |
+| 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | 2D prefix sums, inclusion-exclusion on the rectangle corners | [0304-range-sum-query-2d-immutable-medium.java](segment-tree/0304-range-sum-query-2d-immutable-medium.java) |
+| 307 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | Fenwick tree, point update and prefix sum both walk O(log n) blocks | [0307-range-sum-query-mutable-medium.java](segment-tree/0307-range-sum-query-mutable-medium.java) |
+| 327 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | Prefix sums + merge sort, two pointers count valid pairs across the halves | [0327-count-of-range-sum-hard.java](segment-tree/0327-count-of-range-sum-hard.java) |
 
 ## Note
 
