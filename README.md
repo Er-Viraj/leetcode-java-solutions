@@ -48,6 +48,7 @@ visible without opening the file.
 | 29 | 11 Dec 2026 | Two Heaps | 4 |
 | 30 | 12 Dec 2026 | Divide and Conquer | 4 |
 | 31 | 13 Dec 2026 | Segment Tree / Fenwick Tree | 4 |
+| 32 | 14 Dec 2026 | Game Theory | 4 |
 
 ## Arrays & Hashing
 
@@ -310,6 +311,15 @@ visible without opening the file.
 | 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | 2D prefix sums, inclusion-exclusion on the rectangle corners | [0304-range-sum-query-2d-immutable-medium.java](segment-tree/0304-range-sum-query-2d-immutable-medium.java) |
 | 307 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | Fenwick tree, point update and prefix sum both walk O(log n) blocks | [0307-range-sum-query-mutable-medium.java](segment-tree/0307-range-sum-query-mutable-medium.java) |
 | 327 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | Prefix sums + merge sort, two pointers count valid pairs across the halves | [0327-count-of-range-sum-hard.java](segment-tree/0327-count-of-range-sum-hard.java) |
+
+## Game Theory
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | Multiples of 4 are losing, always hand one back | [0292-nim-game-easy.java](game-theory/0292-nim-game-easy.java) |
+| 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | Medium | Interval DP on the score difference, take either end | [0486-predict-the-winner-medium.java](game-theory/0486-predict-the-winner-medium.java) |
+| 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Medium | Score-difference interval DP, Alice wins on a positive difference | [0877-stone-game-medium.java](game-theory/0877-stone-game-medium.java) |
+| 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | Hard | Suffix DP on the score difference, try taking 1-3 stones | [1406-stone-game-iii-hard.java](game-theory/1406-stone-game-iii-hard.java) |
 
 ## Note
 
