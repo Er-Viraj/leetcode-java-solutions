@@ -49,6 +49,7 @@ visible without opening the file.
 | 30 | 12 Dec 2026 | Divide and Conquer | 4 |
 | 31 | 13 Dec 2026 | Segment Tree / Fenwick Tree | 4 |
 | 32 | 14 Dec 2026 | Game Theory | 4 |
+| 33 | 15 Dec 2026 | Shortest Path | 4 | 
 
 ## Arrays & Hashing
 
@@ -320,6 +321,15 @@ visible without opening the file.
 | 486 | [Predict the Winner](https://leetcode.com/problems/predict-the-winner/) | Medium | Interval DP on the score difference, take either end | [0486-predict-the-winner-medium.java](game-theory/0486-predict-the-winner-medium.java) |
 | 877 | [Stone Game](https://leetcode.com/problems/stone-game/) | Medium | Score-difference interval DP, Alice wins on a positive difference | [0877-stone-game-medium.java](game-theory/0877-stone-game-medium.java) |
 | 1406 | [Stone Game III](https://leetcode.com/problems/stone-game-iii/) | Hard | Suffix DP on the score difference, try taking 1-3 stones | [1406-stone-game-iii-hard.java](game-theory/1406-stone-game-iii-hard.java) |
+
+## Shortest Path
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | Dijkstra from the source, answer is the largest shortest distance | [0743-network-delay-time-medium.java](shortest-path/0743-network-delay-time-medium.java) |
+| 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Bellman-Ford for k + 1 rounds, relaxing from a copy each round | [0787-cheapest-flights-within-k-stops-medium.java](shortest-path/0787-cheapest-flights-within-k-stops-medium.java) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | The centre is the node shared by the first two edges | [1791-find-center-of-star-graph-easy.java](shortest-path/1791-find-center-of-star-graph-easy.java) |
+| 2045 | [Second Minimum Time to Reach Destination](https://leetcode.com/problems/second-minimum-time-to-reach-destination/) | Hard | Dijkstra keeping two distinct arrival times per vertex, wait out red signals | [2045-second-minimum-time-to-reach-destination-hard.java](shortest-path/2045-second-minimum-time-to-reach-destination-hard.java) |
 
 ## Note
 
