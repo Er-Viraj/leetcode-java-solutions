@@ -50,6 +50,7 @@ visible without opening the file.
 | 31 | 13 Dec 2026 | Segment Tree / Fenwick Tree | 4 |
 | 32 | 14 Dec 2026 | Game Theory | 4 |
 | 33 | 15 Dec 2026 | Shortest Path | 4 | 
+ | 34 | 16 Dec 2026 | Knapsack DP | 4 |
 
 ## Arrays & Hashing
 
@@ -330,6 +331,15 @@ visible without opening the file.
 | 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Bellman-Ford for k + 1 rounds, relaxing from a copy each round | [0787-cheapest-flights-within-k-stops-medium.java](shortest-path/0787-cheapest-flights-within-k-stops-medium.java) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | The centre is the node shared by the first two edges | [1791-find-center-of-star-graph-easy.java](shortest-path/1791-find-center-of-star-graph-easy.java) |
 | 2045 | [Second Minimum Time to Reach Destination](https://leetcode.com/problems/second-minimum-time-to-reach-destination/) | Hard | Dijkstra keeping two distinct arrival times per vertex, wait out red signals | [2045-second-minimum-time-to-reach-destination-hard.java](shortest-path/2045-second-minimum-time-to-reach-destination-hard.java) |
+
+## Knapsack DP
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | 0/1 knapsack on half the total, sums walked downwards | [0416-partition-equal-subset-sum-medium.java](knapsack/0416-partition-equal-subset-sum-medium.java) |
+| 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Signs collapse to counting subsets summing to (total + target) / 2 | [0494-target-sum-medium.java](knapsack/0494-target-sum-medium.java) |
+| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | Cheapest cost to each step from one or two steps below, two variables | [0746-min-cost-climbing-stairs-easy.java](knapsack/0746-min-cost-climbing-stairs-easy.java) |
+| 879 | [Profitable Schemes](https://leetcode.com/problems/profitable-schemes/) | Hard | 0/1 knapsack over members and profit capped at minProfit | [0879-profitable-schemes-hard.java](knapsack/0879-profitable-schemes-hard.java) |
 
 ## Note
 
