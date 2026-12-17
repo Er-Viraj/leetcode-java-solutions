@@ -51,6 +51,7 @@ visible without opening the file.
 | 32 | 14 Dec 2026 | Game Theory | 4 |
 | 33 | 15 Dec 2026 | Shortest Path | 4 | 
  | 34 | 16 Dec 2026 | Knapsack DP | 4 |
+| 35 | 17 Dec 2026 | Bitmask DP | 4 |
 
 ## Arrays & Hashing
 
@@ -340,6 +341,15 @@ visible without opening the file.
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Signs collapse to counting subsets summing to (total + target) / 2 | [0494-target-sum-medium.java](knapsack/0494-target-sum-medium.java) |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | Cheapest cost to each step from one or two steps below, two variables | [0746-min-cost-climbing-stairs-easy.java](knapsack/0746-min-cost-climbing-stairs-easy.java) |
 | 879 | [Profitable Schemes](https://leetcode.com/problems/profitable-schemes/) | Hard | 0/1 knapsack over members and profit capped at minProfit | [0879-profitable-schemes-hard.java](knapsack/0879-profitable-schemes-hard.java) |
+
+## Bitmask DP
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | ans[i] = ans[i shifted right by 1] plus the lowest bit | [0338-counting-bits-easy.java](bitmask-dp/0338-counting-bits-easy.java) |
+| 464 | [Can I Win](https://leetcode.com/problems/can-i-win/) | Medium | Memoised minimax over the mask of used numbers | [0464-can-i-win-medium.java](bitmask-dp/0464-can-i-win-medium.java) |
+| 526 | [Beautiful Arrangement](https://leetcode.com/problems/beautiful-arrangement/) | Medium | Mask of placed numbers, next position is the set-bit count plus 1 | [0526-beautiful-arrangement-medium.java](bitmask-dp/0526-beautiful-arrangement-medium.java) |
+| 847 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | Hard | BFS over (node, visited mask) states from every start | [0847-shortest-path-visiting-all-nodes-hard.java](bitmask-dp/0847-shortest-path-visiting-all-nodes-hard.java) |
 
 ## Note
 
