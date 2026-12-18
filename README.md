@@ -52,6 +52,7 @@ visible without opening the file.
 | 33 | 15 Dec 2026 | Shortest Path | 4 | 
  | 34 | 16 Dec 2026 | Knapsack DP | 4 |
 | 35 | 17 Dec 2026 | Bitmask DP | 4 |
+| 36 | 18 Dec 2026 | String Matching | 4 |
 
 ## Arrays & Hashing
 
@@ -350,6 +351,15 @@ visible without opening the file.
 | 464 | [Can I Win](https://leetcode.com/problems/can-i-win/) | Medium | Memoised minimax over the mask of used numbers | [0464-can-i-win-medium.java](bitmask-dp/0464-can-i-win-medium.java) |
 | 526 | [Beautiful Arrangement](https://leetcode.com/problems/beautiful-arrangement/) | Medium | Mask of placed numbers, next position is the set-bit count plus 1 | [0526-beautiful-arrangement-medium.java](bitmask-dp/0526-beautiful-arrangement-medium.java) |
 | 847 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | Hard | BFS over (node, visited mask) states from every start | [0847-shortest-path-visiting-all-nodes-hard.java](bitmask-dp/0847-shortest-path-visiting-all-nodes-hard.java) |
+
+## String Matching
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | KMP, on a mismatch fall back through the lps table instead of restarting | [0028-find-the-index-of-the-first-occurrence-in-a-string-easy.java](string-matching/0028-find-the-index-of-the-first-occurrence-in-a-string-easy.java) |
+| 187 | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | Medium | Two bits per base, a 10-base window is a 20-bit rolling code | [0187-repeated-dna-sequences-medium.java](string-matching/0187-repeated-dna-sequences-medium.java) |
+| 214 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard | KMP prefix function of s + '#' + reverse(s) gives the longest palindromic prefix | [0214-shortest-palindrome-hard.java](string-matching/0214-shortest-palindrome-hard.java) |
+| 686 | [Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | Medium | Repeat a to cover b, then check that and one extra copy | [0686-repeated-string-match-medium.java](string-matching/0686-repeated-string-match-medium.java) |
 
 ## Note
 
