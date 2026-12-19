@@ -53,6 +53,7 @@ visible without opening the file.
  | 34 | 16 Dec 2026 | Knapsack DP | 4 |
 | 35 | 17 Dec 2026 | Bitmask DP | 4 |
 | 36 | 18 Dec 2026 | String Matching | 4 |
+| 37 | 19 Dec 2026 | Combinatorics / Counting DP | 4 |
 
 ## Arrays & Hashing
 
@@ -360,6 +361,15 @@ visible without opening the file.
 | 187 | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | Medium | Two bits per base, a 10-base window is a 20-bit rolling code | [0187-repeated-dna-sequences-medium.java](string-matching/0187-repeated-dna-sequences-medium.java) |
 | 214 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard | KMP prefix function of s + '#' + reverse(s) gives the longest palindromic prefix | [0214-shortest-palindrome-hard.java](string-matching/0214-shortest-palindrome-hard.java) |
 | 686 | [Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | Medium | Repeat a to cover b, then check that and one extra copy | [0686-repeated-string-match-medium.java](string-matching/0686-repeated-string-match-medium.java) |
+
+## Combinatorics / Counting DP
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Ways to a cell are ways from above plus ways from the left, one rolling row | [0062-unique-paths-medium.java](combinatorics/0062-unique-paths-medium.java) |
+| 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Each interior entry is the sum of the two entries above it | [0118-pascals-triangle-easy.java](combinatorics/0118-pascals-triangle-easy.java) |
+| 377 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Medium | dp over the total, last element can be any num, so order counts | [0377-combination-sum-iv-medium.java](combinatorics/0377-combination-sum-iv-medium.java) |
+| 1220 | [Count Vowels Permutation](https://leetcode.com/problems/count-vowels-permutation/) | Hard | Five counters by last vowel, advanced with the follow rules backwards | [1220-count-vowels-permutation-hard.java](combinatorics/1220-count-vowels-permutation-hard.java) |
 
 ## Note
 
