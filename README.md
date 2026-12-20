@@ -54,6 +54,7 @@ visible without opening the file.
 | 35 | 17 Dec 2026 | Bitmask DP | 4 |
 | 36 | 18 Dec 2026 | String Matching | 4 |
 | 37 | 19 Dec 2026 | Combinatorics / Counting DP | 4 |
+| 38 | 20 Dec 2026 | Simulation | 4 |
 
 ## Arrays & Hashing
 
@@ -370,6 +371,15 @@ visible without opening the file.
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Each interior entry is the sum of the two entries above it | [0118-pascals-triangle-easy.java](combinatorics/0118-pascals-triangle-easy.java) |
 | 377 | [Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Medium | dp over the total, last element can be any num, so order counts | [0377-combination-sum-iv-medium.java](combinatorics/0377-combination-sum-iv-medium.java) |
 | 1220 | [Count Vowels Permutation](https://leetcode.com/problems/count-vowels-permutation/) | Hard | Five counters by last vowel, advanced with the follow rules backwards | [1220-count-vowels-permutation-hard.java](combinatorics/1220-count-vowels-permutation-hard.java) |
+
+## Simulation
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 68 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Greedy line packing, leftover spaces spread over the gaps, left gaps first | [0068-text-justification-hard.java](simulation/0068-text-justification-hard.java) |
+| 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Walk diagonally, bounce off the edges to the next diagonal | [0498-diagonal-traverse-medium.java](simulation/0498-diagonal-traverse-medium.java) |
+| 657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | Track the (x, y) position, both coordinates must cancel to zero | [0657-robot-return-to-origin-easy.java](simulation/0657-robot-return-to-origin-easy.java) |
+| 885 | [Spiral Matrix III](https://leetcode.com/problems/spiral-matrix-iii/) | Medium | Simulate the spiral, legs grow every two turns, record in-grid cells | [0885-spiral-matrix-iii-medium.java](simulation/0885-spiral-matrix-iii-medium.java) |
 
 ## Note
 
