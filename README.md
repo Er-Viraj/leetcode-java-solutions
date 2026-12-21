@@ -55,6 +55,7 @@ visible without opening the file.
 | 36 | 18 Dec 2026 | String Matching | 4 |
 | 37 | 19 Dec 2026 | Combinatorics / Counting DP | 4 |
 | 38 | 20 Dec 2026 | Simulation | 4 |
+| 39 | 21 Dec 2026 | Geometry | 4 |
 
 ## Arrays & Hashing
 
@@ -380,6 +381,15 @@ visible without opening the file.
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Walk diagonally, bounce off the edges to the next diagonal | [0498-diagonal-traverse-medium.java](simulation/0498-diagonal-traverse-medium.java) |
 | 657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | Track the (x, y) position, both coordinates must cancel to zero | [0657-robot-return-to-origin-easy.java](simulation/0657-robot-return-to-origin-easy.java) |
 | 885 | [Spiral Matrix III](https://leetcode.com/problems/spiral-matrix-iii/) | Medium | Simulate the spiral, legs grow every two turns, record in-grid cells | [0885-spiral-matrix-iii-medium.java](simulation/0885-spiral-matrix-iii-medium.java) |
+
+## Geometry
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 587 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | Hard | Andrew monotone chain convex hull, collinear boundary points kept | [0587-erect-the-fence-hard.java](geometry/0587-erect-the-fence-hard.java) |
+| 939 | [Minimum Area Rectangle](https://leetcode.com/problems/minimum-area-rectangle/) | Medium | Group by column, shared y values give the smallest height per column pair | [0939-minimum-area-rectangle-medium.java](geometry/0939-minimum-area-rectangle-medium.java) |
+| 963 | [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) | Medium | Right-angle corner plus perpendicular neighbours force the fourth corner | [0963-minimum-area-rectangle-ii-medium.java](geometry/0963-minimum-area-rectangle-ii-medium.java) |
+| 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | Cross product with the direction from the first two points must be zero | [1232-check-if-it-is-a-straight-line-easy.java](geometry/1232-check-if-it-is-a-straight-line-easy.java) |
 
 ## Note
 
