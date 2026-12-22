@@ -56,6 +56,7 @@ visible without opening the file.
 | 37 | 19 Dec 2026 | Combinatorics / Counting DP | 4 |
 | 38 | 20 Dec 2026 | Simulation | 4 |
 | 39 | 21 Dec 2026 | Geometry | 4 |
+| 40 | 22 Dec 2026 | Tree DP | 4 |
 
 ## Arrays & Hashing
 
@@ -390,6 +391,15 @@ visible without opening the file.
 | 939 | [Minimum Area Rectangle](https://leetcode.com/problems/minimum-area-rectangle/) | Medium | Group by column, shared y values give the smallest height per column pair | [0939-minimum-area-rectangle-medium.java](geometry/0939-minimum-area-rectangle-medium.java) |
 | 963 | [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) | Medium | Right-angle corner plus perpendicular neighbours force the fourth corner | [0963-minimum-area-rectangle-ii-medium.java](geometry/0963-minimum-area-rectangle-ii-medium.java) |
 | 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | Cross product with the direction from the first two points must be zero | [1232-check-if-it-is-a-straight-line-easy.java](geometry/1232-check-if-it-is-a-straight-line-easy.java) |
+
+## Tree DP
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Return best downward sum, clamp negative children, record the bend | [0124-binary-tree-maximum-path-sum-hard.java](tree-dp/0124-binary-tree-maximum-path-sum-hard.java) |
+| 337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Two states per node: rob this, or skip it and free the children | [0337-house-robber-iii-medium.java](tree-dp/0337-house-robber-iii-medium.java) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Return height, record left height plus right height at each node | [0543-diameter-of-binary-tree-easy.java](tree-dp/0543-diameter-of-binary-tree-easy.java) |
+| 979 | [Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/) | Medium | Return excess coins, sum abs(excess) as moves across each edge | [0979-distribute-coins-in-binary-tree-medium.java](tree-dp/0979-distribute-coins-in-binary-tree-medium.java) |
 
 ## Note
 
