@@ -57,6 +57,7 @@ visible without opening the file.
 | 38 | 20 Dec 2026 | Simulation | 4 |
 | 39 | 21 Dec 2026 | Geometry | 4 |
 | 40 | 22 Dec 2026 | Tree DP | 4 |
+| 41 | 23 Dec 2026 | Queue / Deque | 4 |
 
 ## Arrays & Hashing
 
@@ -400,6 +401,15 @@ visible without opening the file.
 | 337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | Two states per node: rob this, or skip it and free the children | [0337-house-robber-iii-medium.java](tree-dp/0337-house-robber-iii-medium.java) |
 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Return height, record left height plus right height at each node | [0543-diameter-of-binary-tree-easy.java](tree-dp/0543-diameter-of-binary-tree-easy.java) |
 | 979 | [Distribute Coins in Binary Tree](https://leetcode.com/problems/distribute-coins-in-binary-tree/) | Medium | Return excess coins, sum abs(excess) as moves across each edge | [0979-distribute-coins-in-binary-tree-medium.java](tree-dp/0979-distribute-coins-in-binary-tree-medium.java) |
+
+## Queue / Deque
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | Monotonic deque of indices, values decreasing, front is the window max | [0239-sliding-window-maximum-hard.java](queue-deque/0239-sliding-window-maximum-hard.java) |
+| 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Ring array with head plus size, tail slot derived with modulo | [0622-design-circular-queue-medium.java](queue-deque/0622-design-circular-queue-medium.java) |
+| 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Queue of ping times, drop those older than t - 3000 from the front | [0933-number-of-recent-calls-easy.java](queue-deque/0933-number-of-recent-calls-easy.java) |
+| 1670 | [Design Front Middle Back Queue](https://leetcode.com/problems/design-front-middle-back-queue/) | Medium | Two balanced deques, frontmost middle is the last of the left half | [1670-design-front-middle-back-queue-medium.java](queue-deque/1670-design-front-middle-back-queue-medium.java) |
 
 ## Note
 
