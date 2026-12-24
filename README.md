@@ -58,6 +58,7 @@ visible without opening the file.
 | 39 | 21 Dec 2026 | Geometry | 4 |
 | 40 | 22 Dec 2026 | Tree DP | 4 |
 | 41 | 23 Dec 2026 | Queue / Deque | 4 |
+| 42 | 24 Dec 2026 | Hash Table | 4 |
 
 ## Arrays & Hashing
 
@@ -410,6 +411,15 @@ visible without opening the file.
 | 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | Ring array with head plus size, tail slot derived with modulo | [0622-design-circular-queue-medium.java](queue-deque/0622-design-circular-queue-medium.java) |
 | 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Queue of ping times, drop those older than t - 3000 from the front | [0933-number-of-recent-calls-easy.java](queue-deque/0933-number-of-recent-calls-easy.java) |
 | 1670 | [Design Front Middle Back Queue](https://leetcode.com/problems/design-front-middle-back-queue/) | Medium | Two balanced deques, frontmost middle is the last of the left half | [1670-design-front-middle-back-queue-medium.java](queue-deque/1670-design-front-middle-back-queue-medium.java) |
+
+## Hash Table
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | Sliding window of equal-length chunks per offset, frequency map of needed words | [0030-substring-with-concatenation-of-all-words-hard.java](hash-table/0030-substring-with-concatenation-of-all-words-hard.java) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | HashSet, only count upward from run heads with no predecessor | [0128-longest-consecutive-sequence-medium.java](hash-table/0128-longest-consecutive-sequence-medium.java) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | HashSet, a failed add means the value was seen before | [0217-contains-duplicate-easy.java](hash-table/0217-contains-duplicate-easy.java) |
+| 380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | ArrayList plus value-to-index map, swap with last element on remove | [0380-insert-delete-getrandom-o1-medium.java](hash-table/0380-insert-delete-getrandom-o1-medium.java) |
 
 ## Note
 
