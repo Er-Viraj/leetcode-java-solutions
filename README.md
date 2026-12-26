@@ -60,6 +60,7 @@ visible without opening the file.
 | 41 | 23 Dec 2026 | Queue / Deque | 4 |
 | 42 | 24 Dec 2026 | Hash Table | 4 |
 | 43 | 25 Dec 2026 | LCA / Binary Lifting | 4 |
+| 44 | 26 Dec 2026 | String DP | 4 |
 
 ## Arrays & Hashing
 
@@ -430,6 +431,15 @@ visible without opening the file.
 | 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | Post-order DFS, both sides non-null means this node is the LCA | [0236-lowest-common-ancestor-of-a-binary-tree-medium.java](lca-binary-lifting/0236-lowest-common-ancestor-of-a-binary-tree-medium.java) |
 | 1123 | [Lowest Common Ancestor of Deepest Leaves](https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves/) | Medium | DFS returns deepest-leaf depth plus its LCA, equal depths join at this node | [1123-lowest-common-ancestor-of-deepest-leaves-medium.java](lca-binary-lifting/1123-lowest-common-ancestor-of-deepest-leaves-medium.java) |
 | 1483 | [Kth Ancestor of a Tree Node](https://leetcode.com/problems/kth-ancestor-of-a-tree-node/) | Hard | Binary lifting table of 2^j-th ancestors, one jump per set bit of k | [1483-kth-ancestor-of-a-tree-node-hard.java](lca-binary-lifting/1483-kth-ancestor-of-a-tree-node-hard.java) |
+
+## String DP
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | DP over prefixes, i + j fixes the next s3 character, one rolling row | [0097-interleaving-string-medium.java](string-dp/0097-interleaving-string-medium.java) |
+| 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | Counting DP over prefixes, one row updated right to left, empty target is 1 way | [0115-distinct-subsequences-hard.java](string-dp/0115-distinct-subsequences-hard.java) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two pointers, advance in s whenever characters match while scanning t | [0392-is-subsequence-easy.java](string-dp/0392-is-subsequence-easy.java) |
+| 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | Two-string DP in one rolling row, diagonal kept in a prev variable | [1143-longest-common-subsequence-medium.java](string-dp/1143-longest-common-subsequence-medium.java) |
 
 ## Note
 
