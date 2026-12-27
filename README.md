@@ -61,6 +61,7 @@ visible without opening the file.
 | 42 | 24 Dec 2026 | Hash Table | 4 |
 | 43 | 25 Dec 2026 | LCA / Binary Lifting | 4 |
 | 44 | 26 Dec 2026 | String DP | 4 |
+| 45 | 27 Dec 2026 | Sweep Line / Difference Array | 4 |
 
 ## Arrays & Hashing
 
@@ -440,6 +441,15 @@ visible without opening the file.
 | 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | Counting DP over prefixes, one row updated right to left, empty target is 1 way | [0115-distinct-subsequences-hard.java](string-dp/0115-distinct-subsequences-hard.java) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two pointers, advance in s whenever characters match while scanning t | [0392-is-subsequence-easy.java](string-dp/0392-is-subsequence-easy.java) |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | Two-string DP in one rolling row, diagonal kept in a prev variable | [1143-longest-common-subsequence-medium.java](string-dp/1143-longest-common-subsequence-medium.java) |
+
+## Sweep Line / Difference Array
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 729 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | TreeMap by start time, only the floor and ceiling neighbours can conflict | [0729-my-calendar-i-medium.java](sweep-line/0729-my-calendar-i-medium.java) |
+| 732 | [My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard | Difference map of endpoints, sweep in time order for the max overlap | [0732-my-calendar-iii-hard.java](sweep-line/0732-my-calendar-iii-hard.java) |
+| 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Difference array over positions, sweep the load against capacity | [1094-car-pooling-medium.java](sweep-line/1094-car-pooling-medium.java) |
+| 1854 | [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) | Easy | Difference array over years, earliest year at the peak population | [1854-maximum-population-year-easy.java](sweep-line/1854-maximum-population-year-easy.java) |
 
 ## Note
 
