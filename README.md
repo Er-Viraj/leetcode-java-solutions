@@ -62,6 +62,7 @@ visible without opening the file.
 | 43 | 25 Dec 2026 | LCA / Binary Lifting | 4 |
 | 44 | 26 Dec 2026 | String DP | 4 |
 | 45 | 27 Dec 2026 | Sweep Line / Difference Array | 4 |
+| 46 | 28 Dec 2026 | Binary Search on Answer | 4 |
 
 ## Arrays & Hashing
 
@@ -450,6 +451,15 @@ visible without opening the file.
 | 732 | [My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard | Difference map of endpoints, sweep in time order for the max overlap | [0732-my-calendar-iii-hard.java](sweep-line/0732-my-calendar-iii-hard.java) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Difference array over positions, sweep the load against capacity | [1094-car-pooling-medium.java](sweep-line/1094-car-pooling-medium.java) |
 | 1854 | [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) | Easy | Difference array over years, earliest year at the peak population | [1854-maximum-population-year-easy.java](sweep-line/1854-maximum-population-year-easy.java) |
+
+## Binary Search on Answer
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | Binary search on [1, n], the guess API is the check | [0374-guess-number-higher-or-lower-easy.java](binary-search-on-answer/0374-guess-number-higher-or-lower-easy.java) |
+| 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | Binary search the cap, greedy check counts parts needed | [0410-split-array-largest-sum-hard.java](binary-search-on-answer/0410-split-array-largest-sum-hard.java) |
+| 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | Binary search the speed, check sums ceil(pile / speed) hours | [0875-koko-eating-bananas-medium.java](binary-search-on-answer/0875-koko-eating-bananas-medium.java) |
+| 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | Binary search the capacity, greedy check fills each day in order | [1011-capacity-to-ship-packages-within-d-days-medium.java](binary-search-on-answer/1011-capacity-to-ship-packages-within-d-days-medium.java) |
 
 ## Note
 
