@@ -63,6 +63,7 @@ visible without opening the file.
 | 44 | 26 Dec 2026 | String DP | 4 |
 | 45 | 27 Dec 2026 | Sweep Line / Difference Array | 4 |
 | 46 | 28 Dec 2026 | Binary Search on Answer | 4 |
+| 47 | 29 Dec 2026 | Number Theory | 4 |
 
 ## Arrays & Hashing
 
@@ -460,6 +461,15 @@ visible without opening the file.
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | Binary search the cap, greedy check counts parts needed | [0410-split-array-largest-sum-hard.java](binary-search-on-answer/0410-split-array-largest-sum-hard.java) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | Binary search the speed, check sums ceil(pile / speed) hours | [0875-koko-eating-bananas-medium.java](binary-search-on-answer/0875-koko-eating-bananas-medium.java) |
 | 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | Binary search the capacity, greedy check fills each day in order | [1011-capacity-to-ship-packages-within-d-days-medium.java](binary-search-on-answer/1011-capacity-to-ship-packages-within-d-days-medium.java) |
+
+## Number Theory
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Divide out factors 2, 3 and 5, the remainder must be 1 | [0263-ugly-number-easy.java](number-theory/0263-ugly-number-easy.java) |
+| 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | Medium | Three-pointer DP merge over factors 2, 3 and 5, advance all ties | [0264-ugly-number-ii-medium.java](number-theory/0264-ugly-number-ii-medium.java) |
+| 313 | [Super Ugly Number](https://leetcode.com/problems/super-ugly-number/) | Medium | One pointer per prime, next value is the smallest candidate | [0313-super-ugly-number-medium.java](number-theory/0313-super-ugly-number-medium.java) |
+| 829 | [Consecutive Numbers Sum](https://leetcode.com/problems/consecutive-numbers-sum/) | Hard | Enumerate run length k, check n minus triangular part is a multiple of k | [0829-consecutive-numbers-sum-hard.java](number-theory/0829-consecutive-numbers-sum-hard.java) |
 
 ## Note
 
