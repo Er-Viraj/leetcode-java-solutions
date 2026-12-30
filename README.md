@@ -64,6 +64,7 @@ visible without opening the file.
 | 45 | 27 Dec 2026 | Sweep Line / Difference Array | 4 |
 | 46 | 28 Dec 2026 | Binary Search on Answer | 4 |
 | 47 | 29 Dec 2026 | Number Theory | 4 |
+| 48 | 30 Dec 2026 | Palindrome DP | 4 |
 
 ## Arrays & Hashing
 
@@ -470,6 +471,15 @@ visible without opening the file.
 | 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | Medium | Three-pointer DP merge over factors 2, 3 and 5, advance all ties | [0264-ugly-number-ii-medium.java](number-theory/0264-ugly-number-ii-medium.java) |
 | 313 | [Super Ugly Number](https://leetcode.com/problems/super-ugly-number/) | Medium | One pointer per prime, next value is the smallest candidate | [0313-super-ugly-number-medium.java](number-theory/0313-super-ugly-number-medium.java) |
 | 829 | [Consecutive Numbers Sum](https://leetcode.com/problems/consecutive-numbers-sum/) | Hard | Enumerate run length k, check n minus triangular part is a multiple of k | [0829-consecutive-numbers-sum-hard.java](number-theory/0829-consecutive-numbers-sum-hard.java) |
+
+## Palindrome DP
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | Precomputed palindrome table plus backtracking over palindromic prefixes | [0131-palindrome-partitioning-medium.java](palindrome-dp/0131-palindrome-partitioning-medium.java) |
+| 132 | [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) | Hard | Expand around centres, relax min pieces for each prefix | [0132-palindrome-partitioning-ii-hard.java](palindrome-dp/0132-palindrome-partitioning-ii-hard.java) |
+| 516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | Interval DP in one rolling row, equal ends add 2 | [0516-longest-palindromic-subsequence-medium.java](palindrome-dp/0516-longest-palindromic-subsequence-medium.java) |
+| 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | Two pointers, on mismatch try deleting either side | [0680-valid-palindrome-ii-easy.java](palindrome-dp/0680-valid-palindrome-ii-easy.java) |
 
 ## Note
 
