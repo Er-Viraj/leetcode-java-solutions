@@ -65,6 +65,7 @@ visible without opening the file.
 | 46 | 28 Dec 2026 | Binary Search on Answer | 4 |
 | 47 | 29 Dec 2026 | Number Theory | 4 |
 | 48 | 30 Dec 2026 | Palindrome DP | 4 |
+| 49 | 31 Dec 2026 | XOR / Binary Trie | 4 |
 
 ## Arrays & Hashing
 
@@ -480,6 +481,15 @@ visible without opening the file.
 | 132 | [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) | Hard | Expand around centres, relax min pieces for each prefix | [0132-palindrome-partitioning-ii-hard.java](palindrome-dp/0132-palindrome-partitioning-ii-hard.java) |
 | 516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | Interval DP in one rolling row, equal ends add 2 | [0516-longest-palindromic-subsequence-medium.java](palindrome-dp/0516-longest-palindromic-subsequence-medium.java) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | Two pointers, on mismatch try deleting either side | [0680-valid-palindrome-ii-easy.java](palindrome-dp/0680-valid-palindrome-ii-easy.java) |
+
+## XOR / Binary Trie
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | XOR indices and values, present numbers cancel in pairs | [0268-missing-number-easy.java](xor-trie/0268-missing-number-easy.java) |
+| 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | Medium | Binary trie, greedily prefer the opposite bit at each level | [0421-maximum-xor-of-two-numbers-in-an-array-medium.java](xor-trie/0421-maximum-xor-of-two-numbers-in-an-array-medium.java) |
+| 1707 | [Maximum XOR With an Element From Array](https://leetcode.com/problems/maximum-xor-with-an-element-from-array/) | Hard | Sort queries by limit, insert allowed numbers into a binary trie offline | [1707-maximum-xor-with-an-element-from-array-hard.java](xor-trie/1707-maximum-xor-with-an-element-from-array-hard.java) |
+| 2429 | [Minimize XOR](https://leetcode.com/problems/minimize-xor/) | Medium | Copy set bits of num1 high to low, leftover bits go to lowest zeros | [2429-minimize-xor-medium.java](xor-trie/2429-minimize-xor-medium.java) |
 
 ## Note
 
