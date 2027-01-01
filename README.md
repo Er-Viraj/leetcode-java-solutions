@@ -1,6 +1,6 @@
 # LeetCode Solutions in Java
 
-Daily LeetCode practice in Java — 4 problems a day, topic by topic.
+Daily LeetCode practice in Java — 3 problems a day, topic by topic.
 I solve on LeetCode myself under `engineer_viraj`; this repo is my organised
 reference copy, with the approach and complexity written on each file so I can
 revise fast before interviews.
@@ -65,7 +65,8 @@ visible without opening the file.
 | 46 | 28 Dec 2026 | Binary Search on Answer | 4 |
 | 47 | 29 Dec 2026 | Number Theory | 4 |
 | 48 | 30 Dec 2026 | Palindrome DP | 4 |
-| 49 | 31 Dec 2026 | XOR / Binary Trie | 4 |
+| 49 | 31 Dec 2026 | XOR / Binary Trie | 4 | 
+| 50 | 1 Jan 2027 | Counting / Bucket Sort | 3 |
 
 ## Arrays & Hashing
 
@@ -490,6 +491,14 @@ visible without opening the file.
 | 421 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | Medium | Binary trie, greedily prefer the opposite bit at each level | [0421-maximum-xor-of-two-numbers-in-an-array-medium.java](xor-trie/0421-maximum-xor-of-two-numbers-in-an-array-medium.java) |
 | 1707 | [Maximum XOR With an Element From Array](https://leetcode.com/problems/maximum-xor-with-an-element-from-array/) | Hard | Sort queries by limit, insert allowed numbers into a binary trie offline | [1707-maximum-xor-with-an-element-from-array-hard.java](xor-trie/1707-maximum-xor-with-an-element-from-array-hard.java) |
 | 2429 | [Minimize XOR](https://leetcode.com/problems/minimize-xor/) | Medium | Copy set bits of num1 high to low, leftover bits go to lowest zeros | [2429-minimize-xor-medium.java](xor-trie/2429-minimize-xor-medium.java) |
+
+## Counting / Bucket Sort
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 274 | [H-Index](https://leetcode.com/problems/h-index/) | Medium | Bucket papers by citations capped at n, sweep down until papers reach h | [0274-h-index-medium.java](counting-bucket-sort/0274-h-index-medium.java) |
+| 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Bucket distinct characters by frequency, read highest bucket first | [0451-sort-characters-by-frequency-medium.java](counting-bucket-sort/0451-sort-characters-by-frequency-medium.java) |
+| 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Easy | Frequency array over bounded values, emit arr2 order then the rest ascending | [1122-relative-sort-array-easy.java](counting-bucket-sort/1122-relative-sort-array-easy.java) |
 
 ## Note
 
