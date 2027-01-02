@@ -67,6 +67,7 @@ visible without opening the file.
 | 48 | 30 Dec 2026 | Palindrome DP | 4 |
 | 49 | 31 Dec 2026 | XOR / Binary Trie | 4 | 
 | 50 | 1 Jan 2027 | Counting / Bucket Sort | 3 |
+| 51 | 2 Jan 2027 | Minimum Spanning Tree | 3 |
 
 ## Arrays & Hashing
 
@@ -499,6 +500,14 @@ visible without opening the file.
 | 274 | [H-Index](https://leetcode.com/problems/h-index/) | Medium | Bucket papers by citations capped at n, sweep down until papers reach h | [0274-h-index-medium.java](counting-bucket-sort/0274-h-index-medium.java) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Bucket distinct characters by frequency, read highest bucket first | [0451-sort-characters-by-frequency-medium.java](counting-bucket-sort/0451-sort-characters-by-frequency-medium.java) |
 | 1122 | [Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Easy | Frequency array over bounded values, emit arr2 order then the rest ascending | [1122-relative-sort-array-easy.java](counting-bucket-sort/1122-relative-sort-array-easy.java) |
+
+## Minimum Spanning Tree
+
+| # | Problem | Difficulty | Approach | Solution |
+| --- | --- | --- | --- | --- |
+| 1489 | [Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard | Kruskal per edge: banned edge raising the weight is critical, forced edge keeping it is pseudo-critical | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree-hard.java](minimum-spanning-tree/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree-hard.java) |
+| 1584 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Prim's algorithm, dense O(n^2) form over Manhattan distances | [1584-min-cost-to-connect-all-points-medium.java](minimum-spanning-tree/1584-min-cost-to-connect-all-points-medium.java) |
+| 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | Kruskal over neighbouring cells, stop when start and target connect | [1631-path-with-minimum-effort-medium.java](minimum-spanning-tree/1631-path-with-minimum-effort-medium.java) |
 
 ## Note
 
